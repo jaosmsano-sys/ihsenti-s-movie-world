@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ihsenti</title>
+    <link rel="stylesheet" href="aesthetics.css">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div id="cursor"></div>
+
+<!-- Floating Hearts -->
+<div class="hearts-container"></div>
+
+<!-- Hero Section -->
+<header class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">
+        <h1>Welcome Ihsenti ❤️</h1>
+        <p>Your personal movie & series paradise</p>
+        <img src="images/muse-02.jpg" alt="Ihsenti" class="hero-img">
+        <div class="scroll-down">↓ ahbt lota ↓</div>
+    </div>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#spinwheel">dawer l3ajla</a></li>
+        <li><a href="#quiz">Quiz</a></li>
+        <li><a href="#memory">Memory Lane</a></li>
+        <li><a href="#recommend">Recommendations</a></li>
+    </ul>
+</nav>
+
+<!-- Spin Wheel Section -->
+<section id="spinwheel" class="section">
+    <h2>🎡 Spin the Wheel & Pick a Movie/Series</h2>
+    <canvas id="wheel" width="400" height="400"></canvas>
+    <button id="spinBtn">dawer</button>
+    <p id="wheelResult"></p>
+</section>
+
+<!-- NEW ADVANCED QUIZ SECTION -->
+<section id="quiz" class="section">
+    <h2>🎭 The Character Connection Quiz</h2>
+    <div id="quiz-container"></div>
+</section>
+
+<!-- QUIZ RESULTS -->
+<section id="quiz-results" class="section hidden">
+    <h2>zaama ntala3hom lkol</h2>
+
+    <div class="photos">
+        <div>
+            <img src="images/heya.jpg" class="small-pic">
+            <p>Ihsenti</p>
+        </div>
+        <div>
+            <img src="images/ena.jpg" class="small-pic">
+            <p>Aboudk</p>
+        </div>
+    </div>
+
+    <h3 id="score-display"></h3>
+
+    <table id="result-table">
+        <thead>
+            <tr>
+                <th>Question</th>
+                <th>Your Choice</th>
+                <th>My Guess</th>
+                <th>Match</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="final-message" class="final-message"></div>
+</section>
+
+<!-- Memory Lane Section -->
+<section id="memory" class="section">
+    <h2>💖 Memory Lane</h2>
+    <div class="memory-gallery">
+        <div class="memory-card">
+            <img src="images/scene-01.jpg">
+        </div>
+        <div class="memory-card">
+            <img src="images/scene-02.jpg">
+            <p>el villa li 9otli 3jbetk</p>
+        </div>
+        <div class="memory-card">
+            <img src="images/scene-03.jpg">
+        </div>
+    </div>
+</section>
+
+<!-- Recommendations Section -->
+<section id="recommend" class="section">
+    <h2>🌟 Movie & Series Recommendations</h2>
+    <p>Based on your favorites, here are some surprises for you 💌</p>
+    <button id="recommendBtn">Show Me</button>
+    <div id="recommendResult"></div>
+</section>
+
+<footer>
+    <p>Out of all the stories in the world… you are still my favorite one. ❤️</p>
+</footer>
+
+<audio id="dramatic-music" src="images/dramatic.mp3"></audio>
+
+<script src="engine.js"></script>
+</body>
+</html>
+
